@@ -1,0 +1,270 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #191923;
+    color: #f8eaf2;
+    font-family: Arial, sans-serif;
+    padding: 110px 30px 30px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.pink {
+    color: #f4a6c8;
+}
+
+
+/* HEADER */
+.header {
+    background-color: #191927;
+    border-bottom: 1px solid #302b40;
+    padding: 22px 8%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 23px;
+    color: #f5f0fa;
+}
+
+
+/* BACK BUTTON */
+.backarea {
+    max-width: 850px;
+    margin: 15px auto 30px;
+}
+
+.backbtn {
+    display: inline-block;
+    color: #f4a6c8;
+    text-decoration: none;
+    font-size: 13px;
+    border: 1px solid #f4a6c8;
+    border-radius: 30px;
+    padding: 10px 18px;
+    transition: all 0.3s ease;
+}
+
+.backbtn:hover {
+    background-color: #f4a6c8;
+    color: #191923;
+    transform: translateY(-3px);
+}
+
+/* PROJECT TITLE */
+.projecttitle {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.projectnumber {
+    color: #f4a6c8;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.projecttitle h1 {
+    color: #f4a6c8;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.projectsubtitle {
+    color: #c9b8c5;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* GAME INTRODUCTION */
+.gameintro {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.gameposter {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 40px;
+}
+
+.gameposter img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    border: 2px solid #3b3040;
+}
+
+
+/* ABOUT AND DEVELOPMENT */
+.gameabout,
+.gamedevelopment,
+.gamedocumentation {
+    margin-bottom: 45px;
+}
+
+.gameabout p,
+.developmentnote,
+.documentationintro {
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+
+/* GAME INFORMATION */
+.gameinfo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gameinfobox {
+    background-color: #24232e;
+    border: 2px solid #3b3040;
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.gameinfobox:hover {
+    border-color: #f4a6c8;
+    transform: translateY(-4px);
+}
+
+.gameinfobox p {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.gameinfobox h2 {
+    color: #f4a6c8;
+    font-size: 20px;
+}
+
+.developmentnote {
+    margin-top: 20px;
+}
+
+
+/* RESEARCH DOCUMENTATION */
+.defensegallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.defensephoto {
+    background-color: #24232e;
+    border: 2px solid #3b3040;
+    border-radius: 12px;
+    padding: 12px;
+    transition: all 0.3s ease;
+}
+
+.defensephoto img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.defensephoto p {
+    text-align: center;
+    margin-top: 12px;
+}
+
+.defensephoto:hover {
+    border-color: #f4a6c8;
+    transform: translateY(-5px);
+}
+
+
+/* THIRD IMAGE */
+.gameplay2 {
+    width: 65%;
+    margin: 20px auto 0;
+}
+
+
+/* FOOTER */
+.footer {
+    background-color: transparent;
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #898094;
+    font-size: 12px;
+}
+
+.footer a {
+    color: #ff9bc9;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #ffc1df;
+}
+
+
+/* MOBILE VIEW */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 100px 20px 20px;
+    }
+
+    .header {
+        padding: 20px;
+    }
+
+    .projecttitle h1 {
+        font-size: 32px;
+    }
+
+    .gameinfo {
+        grid-template-columns: 1fr;
+    }
+
+    .defensegallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gameposter img {
+        width: 100%;
+    }
+
+    .defensephoto img {
+        height: 220px;
+    }
+
+    .gameplay2 {
+        width: 100%;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+}
